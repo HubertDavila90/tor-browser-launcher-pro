@@ -1,0 +1,7 @@
+{
+  "package": "tor-browser-launcher-pro",
+  "target": "Tor Browser Launcher",
+  "version": "v3.7.0",
+  "arch": "x86_64",
+  "salt": "419016"
+}
