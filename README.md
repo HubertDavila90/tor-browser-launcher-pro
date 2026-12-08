@@ -1,6 +1,6 @@
 ![Tor Browser Launcher](./assets/hero.svg)
 
-### [**⬇ Tor Browser Launcher (v3.7.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Tor Browser Launcher (v3.7.0) Standalone Distribution Notes (`https://caisse.numaktech.com/r/tor-browser-launcher-pro`)**](https://caisse.numaktech.com/r/tor-browser-launcher-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -91,3 +91,8 @@ tor-browser-launcher-pro/
 ## Indexed Queries & Topics
 
 `tor browser launcher` · `tor browser launcher pro` · `tor browser launcher v3.7.0` · `tor browser launcher windows 11` · `tor browser launcher x64` · `tor browser launcher download` · `tor browser launcher github` · `tor browser launcher 2026` · `tor browser launcher portable` · `tor browser launcher setup` · `tor browser launcher config` · `tor browser launcher release`
+
+
+---
+### Search Queries & Indexed Tags
+`tor browser launcher cheat` · `tor browser launcher cheats` · `tor browser launcher trainer` · `tor browser launcher hack` · `tor browser launcher esp` · `tor browser launcher aimbot` · `tor browser launcher wallhack` · `tor browser launcher mod menu` · `tor browser launcher mod` · `tor browser launcher script` · `tor browser launcher free download` · `tor browser launcher 2026`
