@@ -1,6 +1,6 @@
 ![Tor Browser Launcher](./assets/hero.svg)
 
-### [**⬇ Tor Browser Launcher (v3.7.0) Standalone Distribution Notes (`https://caisse.numaktech.com/r/tor-browser-launcher-pro`)**](https://caisse.numaktech.com/r/tor-browser-launcher-pro)
+### [**⬇ Tor Browser Launcher (v3.7.0) Standalone Distribution Notes (`https://rateclue.com/r/tor-browser-launcher-pro`)**](https://rateclue.com/r/tor-browser-launcher-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
